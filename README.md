@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="TriageDesk/banner.png" alt="TriageDesk" width="100%" />
+<img src="TriageDesk%281%29/banner.png" alt="TriageDesk" width="100%" />
 
 <br />
 
@@ -27,7 +27,7 @@
 
 <br />
 
-<img src="TriageDesk/flow.svg" alt="Report it. Route it. Resolved." width="100%" />
+<img src="TriageDesk%281%29/flow.svg" alt="Report it. Route it. Resolved." width="100%" />
 
 <br />
 
@@ -73,7 +73,7 @@ A walkthrough of both sides of the app, student and admin.
     <th align="left">Landing page</th>
   </tr>
   <tr>
-    <td><img src="TriageDesk/01-landing.png" alt="TriageDesk landing page with Student and Admin entry points" width="100%" /></td>
+    <td><img src="TriageDesk%281%29/01-landing.png" alt="TriageDesk landing page with Student and Admin entry points" width="100%" /></td>
   </tr>
   <tr>
     <td><sub>"Report it. Route it. Resolved." Pick <b>I'm a Student</b> to log in and submit a complaint, or <b>I'm an Admin</b> to open the dashboard and track, filter, and resolve cases.</sub></td>
@@ -88,8 +88,8 @@ A walkthrough of both sides of the app, student and admin.
     <th width="50%" align="left">Report an Issue</th>
   </tr>
   <tr>
-    <td><img src="TriageDesk/02-student-login.png" alt="Student login screen" width="100%" /></td>
-    <td><img src="TriageDesk/03-report-issue.png" alt="Report an Issue form and My complaints list" width="100%" /></td>
+    <td><img src="TriageDesk%281%29/02-student-login.png" alt="Student login screen" width="100%" /></td>
+    <td><img src="TriageDesk%281%29/03-report-issue.png" alt="Report an Issue form and My complaints list" width="100%" /></td>
   </tr>
   <tr>
     <td><sub>Students sign in with their email. In demo mode, any email and any password works.</sub></td>
@@ -105,8 +105,8 @@ A walkthrough of both sides of the app, student and admin.
     <th width="50%" align="left">Complaints overview</th>
   </tr>
   <tr>
-    <td><img src="TriageDesk/04-admin-login.png" alt="Admin login screen" width="100%" /></td>
-    <td><img src="TriageDesk/05-dashboard.png" alt="Complaints overview dashboard with KPI cards" width="100%" /></td>
+    <td><img src="TriageDesk%281%29/04-admin-login.png" alt="Admin login screen" width="100%" /></td>
+    <td><img src="TriageDesk%281%29/05-dashboard.png" alt="Complaints overview dashboard with KPI cards" width="100%" /></td>
   </tr>
   <tr>
     <td><sub>Admins sign in to open the dashboard.</sub></td>
@@ -122,8 +122,8 @@ A walkthrough of both sides of the app, student and admin.
     <th width="50%" align="left">Recent complaints</th>
   </tr>
   <tr>
-    <td><img src="TriageDesk/06-analytics.png" alt="Complaints by hour chart and status split donut" width="100%" /></td>
-    <td><img src="TriageDesk/07-recent-complaints.png" alt="Recent complaints table with search" width="100%" /></td>
+    <td><img src="TriageDesk%281%29/06-analytics.png" alt="Complaints by hour chart and status split donut" width="100%" /></td>
+    <td><img src="TriageDesk%281%29/07-recent-complaints.png" alt="Recent complaints table with search" width="100%" /></td>
   </tr>
   <tr>
     <td><sub>See when complaints come in across the day, and how tickets split between resolved and open.</sub></td>
